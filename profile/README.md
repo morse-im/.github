@@ -69,6 +69,15 @@ Blind and low-vision users, screen reader users and accessibility testers are es
 Read [CONTRIBUTING.md](https://github.com/morse-im/morse/blob/main/CONTRIBUTING.md) before opening
 an issue or a pull request.
 
+## Attribution
+
+MORSE's feature research builds on [Telegram Desktop](https://github.com/telegramdesktop/tdesktop),
+[AyuGram Desktop](https://github.com/AyuGram/AyuGramDesktop) and
+[SleepyGram](https://github.com/slpkbt/SleepyGram). Ghost Mode, anti-recall, edit history and the
+local archive are ideas studied in those projects. See the
+[full notice](https://github.com/morse-im/morse/blob/main/NOTICE.md) for attribution and
+dependency licenses.
+
 ## License
 
 MORSE is free software under the GNU General Public License v3.0. MORSE is an independent
